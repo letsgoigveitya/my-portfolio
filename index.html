@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Student Portfolio</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(to bottom, #f8fafc, #e2e8f0);
+  color: #1f2937;
+}
+
+/* HEADER */
+header {
+  background: linear-gradient(to right, #0f172a, #1e293b);
+  color: white;
+  padding: 60px 20px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 32px;
+  letter-spacing: 1px;
+}
+
+header p {
+  margin: 6px 0;
+  opacity: 0.85;
+}
+
+/* NAV */
+nav {
+  background: white;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  padding: 14px;
+  border-bottom: 1px solid #e5e7eb;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+nav a {
+  text-decoration: none;
+  color: #0f172a;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #2563eb;
+  transform: scale(1.05);
+}
+
+/* SECTIONS */
+section {
+  max-width: 900px;
+  margin: auto;
+  padding: 40px 25px;
+}
+
+/* CARD */
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 25px;
+  margin-bottom: 25px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+}
+
+/* HEADINGS */
+h2 {
+  margin-top: 0;
+  color: #2563eb;
+  font-size: 22px;
+}
+
+h3 {
+  margin-bottom: 5px;
+  color: #0f172a;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 25px;
+  background: #0f172a;
+  color: white;
+  margin-top: 40px;
+}
+
+/* SMOOTH SCROLL */
+html {
+  scroll-behavior: smooth;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+  <h1>MY JOURNEY AS A 11TH GRADE STUDENT</h1>
+  <p>Sayre Andrei Buted</p>
+  <p>Richmindale School | Dubai</p>
+  <p>Teacher: Ms. Esther Tolibas</p>
+</header>
+
+<nav>
+  <a href="#academic">Academic</a>
+  <a href="#skill">Skills</a>
+  <a href="#challenge">Challenge</a>
+  <a href="#wellness">Wellness</a>
+  <a href="#future">Future</a>
+  <a href="#reflection">Reflection</a>
+</nav>
+
+<!-- ACADEMIC -->
+<section id="academic">
+  <div class="card">
+    <h2>Academic Artifact</h2>
+    <p>I had a math test about functions and continuity. At first, I got a low score because I did not fully understand the topic and I relied too much on memorizing formulas instead of understanding how they work. I also did not practice enough problems, which made it harder for me to apply the concepts during the test. After receiving feedback from my teacher, Ms. Esther Tolibas, I realized my mistakes and started reviewing the lessons more carefully. I practiced solving different types of problems and asked questions when I was confused. Over time, my understanding improved and my next test result became better. This experience showed me that real learning comes from practice and understanding, not just memorization.</p>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skill">
+  <div class="card">
+    <h2>Skill-Building Artifact</h2>
+    <p>I learned basic web development and created a simple website as part of improving my skills. At the beginning, I found it difficult to understand HTML structure, tags, and how everything connects together. I made many mistakes like missing tags and incorrect formatting, which caused my code not to work properly. However, through consistent practice, watching tutorials, and experimenting on my own, I slowly improved. I learned how to organize content, design layouts, and fix errors. This experience helped me develop patience, problem-solving skills, and a better understanding of how websites work.</p>
+  </div>
+</section>
+
+<!-- CHALLENGE -->
+<section id="challenge">
+  <div class="card">
+    <h2>Challenge Artifact</h2>
+    <p>I struggled with an English essay and almost failed it because my ideas were not clearly organized and I did not provide enough supporting details. At first, I felt frustrated because I thought I did enough work, but the result showed I needed improvement. After receiving feedback from my teacher, I revised my essay by organizing ideas better, adding explanations, and improving structure. This experience taught me that writing is a process and revision is very important.</p>
+  </div>
+</section>
+
+<!-- WELLNESS -->
+<section id="wellness">
+  <div class="card">
+    <h2>Wellness Artifact</h2>
+    <p>I practiced stress management strategies such as improving my sleep schedule, taking study breaks, and doing physical exercise. These habits helped me stay focused and reduced stress during exams and deadlines. I learned that taking care of my health is important for academic success.</p>
+  </div>
+</section>
+
+<!-- FUTURE -->
+<section id="future">
+  <div class="card">
+    <h2>Future-Ready Artifact</h2>
+    <p>I created a basic resume and explored possible career paths. This helped me understand the skills I need to improve such as communication and confidence. It also made me more aware of my future goals and what I need to prepare for after school.</p>
+  </div>
+</section>
+
+<!-- REFLECTION -->
+<section id="reflection">
+  <div class="card">
+    <h2>Reflective Narrative</h2>
+
+    <h3>The Climb</h3>
+    <p>At the start of Grade 11, I entered the school year with uncertainty and pressure. I was not fully confident in my ability to improve academically and struggled with procrastination. My goal was to become more disciplined and improve my performance.</p>
+
+    <h3>The Storms</h3>
+    <p>I experienced burnout and academic pressure during the year. One of my lowest points was almost getting 79 in Calculus, which made me realize I needed to change my habits. Instead of giving up, I reflected and started improving my study approach.</p>
+
+    <h3>The Pivots</h3>
+    <p>I improved my time management and started asking for help when needed. These changes helped me study more effectively and understand lessons better.</p>
+
+    <h3>The Summit</h3>
+    <p>Now I am more disciplined, confident, and better at managing my studies compared to the beginning of Grade 11.</p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Sayre Andrei Buted | Richmindale School</p>
+</footer>
+
+</body>
+</html>
